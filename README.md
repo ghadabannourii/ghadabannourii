@@ -169,7 +169,7 @@ My portfolio includes **Nova**, an AI assistant that answers questions about my 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ghadabannourii&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=C084FC&icon_color=F472B6&text_color=F0FDF4&border_radius=10" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ghadabannourii&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=C084FC&icon_color=F472B6&text_color=F0FDF4&border_radius=10&cachebust=20261214" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghadabannourii&layout=compact&theme=transparent&hide_border=true&title_color=C084FC&text_color=F0FDF4&border_radius=10" alt="Top languages" />
 </div>
 
