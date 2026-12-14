@@ -179,7 +179,7 @@ My portfolio includes **Nova**, an AI assistant that answers questions about my 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ghadabannourii&bg_color=0d1117&color=C084FC&line=F472B6&point=F0FDF4&area=true&hide_border=true" width="100%" alt="activity graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghadabannourii&theme=dracula" width="100%" alt="profile details"/>
 </div>
 
 <div align="center">
