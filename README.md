@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <a name="top"></a>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:7C3AED,100:00C2FF&height=240&section=header&text=Ghada%20Bannouri&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=19&descColor=d0c8ff" width="100%" alt="header"/>
@@ -39,7 +39,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
+<img align="right" src="./ghada.png" width="220" alt="Ghada Bannouri"/>
 
 Hi, I'm **Ghada Bannouri** — a Software Engineering student at **ESPRIT** (Tunisia), passionate about building production-grade, AI-enhanced systems.
 
@@ -154,6 +154,10 @@ Hi, I'm **Ghada Bannouri** — a Software Engineering student at **ESPRIT** (Tun
 <br/><br/>
 
 > 🎯 **I'm actively looking for a 2027 PFE (final-year) internship — feel free to reach out!**
+
+<br/>
+
+⭐ *If you like my work, consider giving a star to the repositories you find useful.*
 
 </div>
 
