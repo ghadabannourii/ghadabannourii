@@ -44,7 +44,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
+<img align="right" src="./ghada_animation.gif" width="260" alt="coding gif"/>
 
 **Ghada Bannouri** — Software Engineering Student @ **ESPRIT** (Tunisia)
 
