@@ -1,7 +1,7 @@
 <div align="center">
   <a name="top"></a>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:C084FC,100:F472B6&height=220&section=header&text=Ghada%20Bannouri&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI&descAlignY=58&descSize=18" width="100%" alt="header"/><img src="./ghada.png" width="100%" alt="Ghada Bannouri banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:C084FC,100:F472B6&height=190&section=header&text=Ghada%20Bannouri&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI&descAlignY=50&descSize=16" width="100%" alt="header"/><img src="./ghada.png" width="100%" alt="Ghada Bannouri banner" />
 
   <br/>
 
