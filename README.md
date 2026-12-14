@@ -15,6 +15,9 @@
   <a href="https://github.com/ghadabannourii?tab=followers">
     <img src="https://img.shields.io/github/followers/ghadabannourii?label=Followers&style=for-the-badge&logo=github&color=F472B6&labelColor=1a1025" alt="Followers" />
   </a>
+  <a href="https://github.com/ghadabannourii?tab=repositories">
+    <img src="https://img.shields.io/github/stars/ghadabannourii?label=Stars&style=for-the-badge&logo=github&color=C084FC&labelColor=1a1025" alt="Total stars earned" />
+  </a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20PFE%202027-C084FC?style=for-the-badge&labelColor=1a1025" alt="Status" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-A855F7?style=for-the-badge&labelColor=1a1025" alt="Focus" />
 
