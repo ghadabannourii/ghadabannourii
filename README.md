@@ -89,6 +89,7 @@
 
 | 📦 Project | 📝 Description | 🧩 Tech Highlights | 🔗 Link |
 |---|---|---|---|
+| **Digital Banking Platform** *(Company / Internship)* | Microservices banking platform (15 Spring Boot services, 3 AI services, 22 Docker containers) with OCR, credit scoring & RAG chatbot | Spring Boot, Kafka, Keycloak, React, XGBoost, RAG, Docker | [![Portfolio](https://img.shields.io/badge/Portfolio-Case_Study-6C63FF?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-ghada-bannouri.vercel.app/projects/banking-platform) ![Private](https://img.shields.io/badge/Repo-Private-gray?style=flat-square&logo=lock&logoColor=white) |
 | **TechHub** *(Personal)* | E-learning platform (courses, quizzes, certificates) + RAG assistant | Angular, NestJS, MongoDB Atlas, FastAPI, ChromaDB, RAG | [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/ghadabannourii/TechHub) |
 | **SmartSite** *(Personal)* | Smart construction management (25 modules, 7 roles, 54 permissions) | React, TypeScript, NestJS, MongoDB, JWT, RBAC, CI/CD | [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/ghadabannourii/SmartSite) |
 | **SkinBeauty** *(Personal)* | AI skincare platform with RAG chatbot & personalized routines | Spring Boot, NestJS, React, FastAPI, Keycloak, Stripe, Ollama | [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/ghadabannourii/SkinBeauty) |
