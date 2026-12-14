@@ -1,9 +1,9 @@
 ﻿<div align="center">
   <a name="top"></a>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6C63FF,100:00C2FF&height=230&section=header&text=Ghada%20Bannouri&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20%26%20AI&descAlignY=56&descSize=18" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C2FF&height=220&section=header&text=Ghada%20Bannouri&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=780&lines=Building+intelligent%2C+scalable+web+applications;Spring+Boot+Microservices+%7C+RAG+%7C+Computer+Vision;Open+to+a+2027+PFE+Internship+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=780&lines=Building+intelligent%2C+scalable+web+applications;Spring+Boot+Microservices+%2B+RAG+%2B+Computer+Vision;Open+to+a+2027+PFE+Internship+%F0%9F%9A%80" alt="Typing SVG" />
 
   <br/>
 
@@ -156,7 +156,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:6C63FF,100:0f172a&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6C63FF&height=120&section=footer" width="100%" alt="footer"/>
 </div>
 
 <p align="right">
@@ -164,3 +164,5 @@
     <img src="https://img.shields.io/badge/⬆️_Back_to_Top-6C63FF?style=for-the-badge" alt="Back to Top">
   </a>
 </p>
+
+
