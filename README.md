@@ -42,6 +42,15 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider"/>
 
+<div align="center">
+  <img src="https://img.shields.io/badge/Full--Stack-Microservices%20%7C%20Web%20Apps-C084FC?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI-RAG%20%7C%20ML%20%7C%20LLM%20Apps-F472B6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Security-Keycloak%20%7C%20OAuth2%20%7C%20JWT-A855F7?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mindset-Clean%20Code%20%7C%20Real%20Impact-1a1025?style=flat-square" />
+</div>
+
+<br/>
+
 ## 👩‍💻 About Me
 
 <img align="right" src="./ghada_animation.gif" width="260" alt="coding gif"/>
@@ -154,7 +163,7 @@ My portfolio includes **Nova**, an AI assistant that answers questions about my 
   </a>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider"/>
 
 ## 📊 GitHub Analytics
 
@@ -167,6 +176,12 @@ My portfolio includes **Nova**, an AI assistant that answers questions about my 
   <img src="https://streak-stats.demolab.com?user=ghadabannourii&theme=transparent&hide_border=true&ring=C084FC&fire=F472B6&currStreakLabel=C084FC&sideLabels=F0FDF4&dates=94A3A0&currStreakNum=F0FDF4&sideNums=F0FDF4&border_radius=10" alt="GitHub streak" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ghadabannourii&bg_color=0d1117&color=C084FC&line=F472B6&point=F0FDF4&area=true&hide_border=true" width="100%" alt="activity graph"/>
+</div>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghadabannourii/ghadabannourii/output/github-contribution-grid-snake-dark.svg" />
@@ -175,11 +190,15 @@ My portfolio includes **Nova**, an AI assistant that answers questions about my 
   </picture>
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider"/>
 
 ## 🤝 Let's Connect
 
 <div align="center">
+
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="wave"/> <b>I love connecting with people and building meaningful projects!</b>
+
+<br/><br/>
 
 <a href="https://portfolio-ghada-bannouri.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-C084FC?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
