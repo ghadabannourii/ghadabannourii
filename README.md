@@ -1,45 +1,49 @@
 <div align="center">
   <a name="top"></a>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:7C3AED,100:00C2FF&height=240&section=header&text=Ghada%20Bannouri&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=19&descColor=d0c8ff" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6C63FF,100:00C2FF&height=220&section=header&text=Ghada%20Bannouri&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=820&lines=Building+intelligent%2C+scalable+web+applications+%F0%9F%9A%80;Spring+Boot+Microservices+%2B+RAG+%2B+Computer+Vision+%F0%9F%A7%A0;Secure+systems+with+Keycloak+%2F+OAuth2+%2F+JWT+%F0%9F%94%90;Open+to+a+2027+PFE+Internship+%E2%9C%A8" alt="Typing SVG" />
+  <img src="./ghada.png" width="180" alt="Ghada Bannouri" />
+
+  <br/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Ghada+Bannouri+%F0%9F%91%8B;Full-Stack+%26+AI+Software+Engineering+Student;I+build+Microservices%2C+RAG+Apps+%26+Smart+Platforms;Open+to+a+2027+PFE+Internship+%F0%9F%9A%80" alt="Typing SVG" />
 
   <br/>
 
   <a href="https://github.com/ghadabannourii">
-    <img src="https://komarev.com/ghpvc/?username=ghadabannourii&label=Profile%20Views&color=6C63FF&style=flat-square" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=ghadabannourii&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile Views" />
   </a>
   <a href="https://github.com/ghadabannourii?tab=followers">
-    <img src="https://img.shields.io/github/followers/ghadabannourii?label=Followers&style=flat-square&logo=github&color=0ea5e9" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/ghadabannourii?label=Followers&style=for-the-badge&logo=github&color=0ea5e9" alt="Followers" />
   </a>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20PFE%202027-00C2A8?style=flat-square&labelColor=1f2937" alt="Status" />
-  <img src="https://img.shields.io/badge/FOCUS-Full--Stack%20%26%20AI-7C3AED?style=flat-square&labelColor=1f2937" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20PFE%202027-00C2A8?style=for-the-badge&labelColor=1f2937" alt="Status" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-7C3AED?style=for-the-badge&labelColor=1f2937" alt="Focus" />
 
   <br/><br/>
 
   <a href="https://portfolio-ghada-bannouri.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20My%20Website-6C63FF?style=for-the-badge&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Visit_My_Portfolio-6C63FF?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/ghada-bannouri-9082392b4/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ghada%20Bannouri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ghadabannouri.221@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ghadabannouri.221%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="./GHADA_BANNOURI_CV.pdf">
-    <img src="https://img.shields.io/badge/📄%20CV-Download%20PDF-00C2A8?style=for-the-badge&logoColor=white" alt="CV" />
+    <img src="https://img.shields.io/badge/CV-View%20%2F%20Download-00C2A8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" />
   </a>
+
+  <br/><br/>
+  <samp>✨ Building real-world products with clean code, smart systems, and real impact. ✨</samp>
 
 </div>
 
-<br/>
-
----
-
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider"/>
 ## 👩‍💻 About Me
 
-<img align="right" src="./ghada.png" width="220" alt="Ghada Bannouri"/>
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
 
 Hi, I'm **Ghada Bannouri** — a Software Engineering student at **ESPRIT** (Tunisia), passionate about building production-grade, AI-enhanced systems.
 
