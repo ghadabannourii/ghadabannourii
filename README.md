@@ -38,9 +38,6 @@
   <br/><br/>
   <samp>Building real-world products with clean code, smart systems, and real impact.</samp>
 
-  <br/><br/>
-  <img src="./assets/code-innovate-impact.gif" width="700" alt="Code. Innovate. Impact signature animation" />
-
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider"/>
@@ -223,6 +220,10 @@ My portfolio includes **Nova**, an AI assistant that answers questions about my 
 <br/>
 
 ⭐ *If you like my work, consider giving a star to the repositories you find useful.*
+
+<br/>
+
+<img src="./assets/code-innovate-impact.gif" width="420" alt="Code. Innovate. Impact signature animation" />
 
 </div>
 
