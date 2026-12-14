@@ -38,6 +38,9 @@
   <br/><br/>
   <samp>Building real-world products with clean code, smart systems, and real impact.</samp>
 
+  <br/><br/>
+  <img src="./assets/code-innovate-impact.gif" width="700" alt="Code. Innovate. Impact signature animation" />
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="animated divider"/>
