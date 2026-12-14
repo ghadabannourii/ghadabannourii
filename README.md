@@ -3,27 +3,27 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6C63FF,100:00C2FF&height=220&section=header&text=Ghada%20Bannouri&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-  <img src="./ghada.png" width="180" alt="Ghada Bannouri" />
+  <img src="./ghada.png" width="100%" alt="Ghada Bannouri banner" />
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Ghada+Bannouri+%F0%9F%91%8B;Full-Stack+%26+AI+Software+Engineering+Student;I+build+Microservices%2C+RAG+Apps+%26+Smart+Platforms;Open+to+a+2027+PFE+Internship+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00D294&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Ghada+Bannouri+%F0%9F%91%8B;Full-Stack+%26+AI+Software+Engineering+Student;I+build+Microservices%2C+RAG+Apps+%26+Smart+Platforms;Open+to+a+2027+PFE+Internship+%F0%9F%9A%80" alt="Typing SVG" />
 
   <br/>
 
   <a href="https://github.com/ghadabannourii">
-    <img src="https://komarev.com/ghpvc/?username=ghadabannourii&label=Profile%20Views&color=6C63FF&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=ghadabannourii&label=Profile%20Views&color=00D294&style=for-the-badge" alt="Profile Views" />
   </a>
   <a href="https://github.com/ghadabannourii?tab=followers">
-    <img src="https://img.shields.io/github/followers/ghadabannourii?label=Followers&style=for-the-badge&logo=github&color=0ea5e9" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/ghadabannourii?label=Followers&style=for-the-badge&logo=github&color=5EE9B5" alt="Followers" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20PFE%202027-00C2A8?style=for-the-badge&labelColor=1f2937" alt="Status" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-7C3AED?style=for-the-badge&labelColor=1f2937" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20PFE%202027-00D294?style=for-the-badge&labelColor=0D1117" alt="Status" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20AI-0f766e?style=for-the-badge&labelColor=0D1117" alt="Focus" />
 
   <br/><br/>
 
   <a href="https://portfolio-ghada-bannouri.vercel.app/">
-    <img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Visit_My_Portfolio-6C63FF?style=for-the-badge" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Visit_My_Portfolio-00D294?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/ghada-bannouri-9082392b4/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -32,7 +32,7 @@
     <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="./GHADA_BANNOURI_CV.pdf">
-    <img src="https://img.shields.io/badge/CV-View%20%2F%20Download-00C2A8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" />
+    <img src="https://img.shields.io/badge/CV-View%20%2F%20Download-00b37e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV" />
   </a>
 
   <br/><br/>
@@ -77,7 +77,7 @@ Hi, I'm **Ghada Bannouri** — a Software Engineering student at **ESPRIT** (Tun
 <p align="center">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-00D294?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
@@ -85,7 +85,7 @@ Hi, I'm **Ghada Bannouri** — a Software Engineering student at **ESPRIT** (Tun
   <img src="https://img.shields.io/badge/OAuth2%20%2F%20OIDC-EB5424?style=for-the-badge" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
   <img src="https://img.shields.io/badge/RBAC-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Microservices-00C2A8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microservices-0f766e?style=for-the-badge" />
 </p>
 
 ---
@@ -128,10 +128,10 @@ Hi, I'm **Ghada Bannouri** — a Software Engineering student at **ESPRIT** (Tun
 ## 🌱 Currently Exploring
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-00D294?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Microservices%20Architecture-6C63FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cloud--Native-0EA5E9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MLOps-00C2A8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud--Native-0f766e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MLOps-00b37e?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Distributed%20Systems-1F2937?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Agentic%20AI-7C3AED?style=for-the-badge" />
 </p>
